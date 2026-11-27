@@ -1,0 +1,10 @@
+# Runtimes no versionados (peso o bloqueados por GitHub >100 MB)
+/php/
+/llamacpu/
+*.gguf
+
+# Artefactos locales
+*.log
+Thumbs.db
+desktop.ini
+storage_backup/
